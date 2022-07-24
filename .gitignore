@@ -11,3 +11,5 @@
 .externalNativeBuild
 .idea
 
+config.bat
+node_modules
